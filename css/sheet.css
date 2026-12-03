@@ -1,0 +1,140 @@
+/* OK GET MAD — printable one-page tools (resources/*.html).
+   On screen: a sheet of paper on black, with a toolbar. In print: the sheet only, US Letter. */
+
+:root {
+  --black: #0a0a0a;
+  --red: #ce2029;
+  --gold: #b8921f;      /* a deeper gold so it holds up on white paper */
+  --gold-bright: #d4af37;
+  --ink: #1a1a1a;
+  --muted: #555;
+  --rule: #cfcfcf;
+  --font: "Archivo", "Helvetica Neue", Arial, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--black);
+  color: var(--ink);
+  font-family: var(--font);
+  font-size: 10.5pt;
+  line-height: 1.45;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+.toolbar {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem;
+  max-width: 8.5in; margin: 0 auto; padding: 1.25rem 0.25rem;
+  color: #fff; font-size: 0.95rem;
+}
+.toolbar a { color: var(--gold-bright); font-weight: 700; text-decoration: none; }
+.toolbar a:hover { text-decoration: underline; }
+.toolbar button {
+  padding: 0.7rem 1.3rem; border: 0; border-radius: 999px;
+  background: var(--red); color: #fff;
+  font: 800 0.85rem var(--font); letter-spacing: 0.1em; text-transform: uppercase; cursor: pointer;
+}
+.toolbar button:hover { background: #e3343d; }
+.toolbar button:focus-visible,
+.toolbar a:focus-visible { outline: 3px solid var(--gold-bright); outline-offset: 3px; }
+
+.sheet {
+  width: 8.5in; min-height: 11in; margin: 0 auto 2rem;
+  padding: 0.55in 0.6in;
+  background: #fff;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+}
+
+@media (max-width: 8.9in) {
+  .sheet { width: auto; min-height: 0; margin: 0 0.5rem 1.5rem; padding: 1.25rem; }
+}
+
+@page { size: letter; margin: 0.45in; }
+
+@media print {
+  body { background: #fff; font-size: 10pt; }
+  .toolbar { display: none; }
+  .sheet { width: auto; min-height: 0; margin: 0; padding: 0; box-shadow: none; }
+}
+
+/* ---------- Sheet header ---------- */
+
+.sheet-head {
+  display: flex; align-items: flex-end; justify-content: space-between; gap: 1rem;
+  padding-bottom: 0.12in; margin-bottom: 0.18in;
+  border-bottom: 3px solid var(--black);
+}
+.mark { margin: 0; font-size: 18pt; font-weight: 900; line-height: 1; color: var(--black); white-space: nowrap; }
+.mark .get,
+.mark .mad { display: inline-block; font-style: italic; transform: skewX(-6deg); }
+.mark .mad { color: var(--red); }
+.domain { margin: 0; font-size: 8.5pt; font-weight: 800; letter-spacing: 0.2em; color: var(--gold); }
+
+h1 { margin: 0 0 0.04in; font-size: 22pt; font-weight: 900; line-height: 1.1; color: var(--black); letter-spacing: -0.01em; }
+.subtitle { margin: 0 0 0.14in; font-size: 11.5pt; font-weight: 700; color: var(--red); }
+h2 {
+  margin: 0.2in 0 0.08in;
+  font-size: 9pt; font-weight: 900; letter-spacing: 0.16em; text-transform: uppercase; color: var(--gold);
+}
+p { margin: 0 0 0.08in; }
+.note { color: var(--muted); font-size: 9pt; }
+.quote { margin: 0 0 0.1in; padding-left: 0.14in; border-left: 3px solid var(--gold); font-style: italic; }
+.red { color: var(--red); }
+.getmad { color: var(--red); font-weight: 900; white-space: nowrap; }
+
+/* ---------- Blocks ---------- */
+
+.grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 0.12in; }
+.box { padding: 0.1in 0.13in; border: 1.5px solid var(--black); border-radius: 6px; break-inside: avoid; }
+.box .letter { font-size: 18pt; font-weight: 900; line-height: 1; color: var(--red); }
+.box h3 { display: flex; align-items: baseline; gap: 0.08in; margin: 0 0 0.04in; font-size: 12.5pt; font-weight: 900; color: var(--black); }
+.box p { margin: 0; font-size: 9.5pt; }
+.box p + p { margin-top: 0.04in; color: var(--muted); }
+
+ol.steps { margin: 0; padding: 0; list-style: none; counter-reset: s; display: grid; gap: 0.05in; }
+ol.steps li { counter-increment: s; position: relative; padding-left: 0.32in; }
+ol.steps li::before {
+  content: counter(s);
+  position: absolute; left: 0; top: -0.01in;
+  width: 0.22in; height: 0.22in; border-radius: 50%;
+  background: var(--black); color: #fff;
+  font-size: 8.5pt; font-weight: 900; line-height: 0.22in; text-align: center;
+}
+
+.checks { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.05in; }
+.checks li { display: flex; gap: 0.1in; align-items: baseline; }
+.checks li::before { content: ""; flex: none; width: 0.13in; height: 0.13in; border: 1.5px solid var(--black); border-radius: 2px; transform: translateY(0.02in); }
+
+.line { display: flex; gap: 0.08in; align-items: flex-end; margin: 0 0 0.09in; }
+.line span { flex: none; font-weight: 700; }
+.line i { flex: 1; border-bottom: 1px solid var(--ink); min-height: 0.24in; }
+.lines i { display: block; border-bottom: 1px solid var(--ink); height: 0.28in; }
+
+table { width: 100%; border-collapse: collapse; }
+th { text-align: left; font-size: 8.5pt; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); padding: 0 0.06in 0.04in; border-bottom: 2px solid var(--black); }
+td { height: 0.38in; border-bottom: 1px solid var(--rule); padding: 0 0.06in; vertical-align: middle; }
+td.choice { width: 1.9in; font-size: 8.5pt; color: var(--muted); white-space: nowrap; }
+td.choice b { display: inline-block; width: 0.12in; height: 0.12in; border: 1.5px solid var(--black); border-radius: 2px; margin-right: 0.04in; vertical-align: -0.01in; }
+
+.circle-row { display: flex; gap: 0.25in; flex-wrap: wrap; font-weight: 700; }
+.circle-row b { color: var(--red); }
+
+.foot { margin-top: 0.16in; padding-top: 0.08in; border-top: 1.5px solid var(--black); display: flex; justify-content: space-between; gap: 1rem; font-size: 8.5pt; color: var(--muted); }
+.foot strong { color: var(--black); }
+
+/* Wallet cards: 3.5in x 2in, cut along the dashes */
+.cut { margin: 0.2in 0 0.08in; text-align: center; font-size: 8pt; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); border-top: 1px dashed #999; padding-top: 0.06in; }
+.wallets { display: flex; gap: 0.2in; justify-content: center; flex-wrap: wrap; }
+.wallet {
+  width: 3.5in; height: 2in; padding: 0.12in 0.15in;
+  border: 1px dashed #888; display: flex; flex-direction: column; justify-content: space-between;
+  background: var(--black); color: #fff; break-inside: avoid;
+}
+.wallet .mark { color: #fff; font-size: 13pt; }
+.wallet .tips { display: grid; grid-template-columns: 1fr 1fr; gap: 0.01in 0.12in; font-size: 8.5pt; font-weight: 700; }
+.wallet .tips b { color: var(--red); }
+.wallet ol { margin: 0; padding-left: 0.16in; font-size: 7.5pt; line-height: 1.35; }
+.wallet .wd { font-size: 7pt; font-weight: 800; letter-spacing: 0.18em; color: var(--gold-bright); }
