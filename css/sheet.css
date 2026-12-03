@@ -87,11 +87,11 @@ p { margin: 0 0 0.08in; }
 
 /* ---------- Blocks ---------- */
 
-.grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 0.12in; }
-.box { padding: 0.1in 0.13in; border: 1.5px solid var(--black); border-radius: 6px; break-inside: avoid; }
-.box .letter { font-size: 18pt; font-weight: 900; line-height: 1; color: var(--red); }
+.grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 0.1in; }
+.box { padding: 0.07in 0.12in; border: 1.5px solid var(--black); border-radius: 6px; break-inside: avoid; }
+.box .letter { font-size: 16pt; font-weight: 900; line-height: 1; color: var(--red); }
 .box h3 { display: flex; align-items: baseline; gap: 0.08in; margin: 0 0 0.04in; font-size: 12.5pt; font-weight: 900; color: var(--black); }
-.box p { margin: 0; font-size: 9.5pt; }
+.box p { margin: 0; font-size: 9pt; line-height: 1.38; }
 .box p + p { margin-top: 0.04in; color: var(--muted); }
 
 ol.steps { margin: 0; padding: 0; list-style: none; counter-reset: s; display: grid; gap: 0.05in; }
@@ -126,7 +126,8 @@ td.choice b { display: inline-block; width: 0.12in; height: 0.12in; border: 1.5p
 .foot strong { color: var(--black); }
 
 /* Wallet cards: 3.5in x 2in, cut along the dashes */
-.cut { margin: 0.2in 0 0.08in; text-align: center; font-size: 8pt; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); border-top: 1px dashed #999; padding-top: 0.06in; }
+.after-steps { margin-top: 0.12in; }
+.cut { margin: 0.14in 0 0.08in; text-align: center; font-size: 8pt; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); border-top: 1px dashed #999; padding-top: 0.06in; }
 .wallets { display: flex; gap: 0.2in; justify-content: center; flex-wrap: wrap; }
 .wallet {
   width: 3.5in; height: 2in; padding: 0.12in 0.15in;

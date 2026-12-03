@@ -285,6 +285,7 @@ ul, ol { margin: 0; padding: 0; }
   white-space: nowrap;
 }
 
+.hero-tagline span { white-space: nowrap; }
 .hero-tagline {
   margin: 0 0 clamp(1.8rem, 4vw, 2.5rem);
   color: var(--white);
