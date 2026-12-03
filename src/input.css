@@ -1,0 +1,105 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Printables (resources/) print on US Letter. */
+@page {
+  size: letter;
+  margin: 0.45in;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+  }
+  body {
+    @apply bg-ink font-sans text-[1.0625rem] leading-relaxed text-white/90 antialiased;
+  }
+  ::selection {
+    @apply bg-brand-red text-white;
+  }
+  h1, h2, h3, h4 {
+    @apply font-extrabold leading-tight tracking-tight text-white;
+  }
+  :focus-visible {
+    @apply rounded outline outline-[3px] outline-offset-[3px] outline-brand-gold;
+  }
+}
+
+@layer components {
+  /* Layout */
+  .container-page {
+    @apply mx-auto w-full max-w-6xl px-5 sm:px-8;
+  }
+  .section {
+    @apply py-16 sm:py-24;
+  }
+
+  /* Eyebrow / kicker label */
+  .eyebrow {
+    @apply mb-3 text-xs font-extrabold uppercase tracking-[0.22em] text-brand-gold sm:text-sm;
+  }
+  .section-title {
+    @apply text-4xl sm:text-5xl lg:text-[3.4rem];
+  }
+  .lead {
+    @apply max-w-prose text-xl font-semibold leading-normal text-white sm:text-2xl;
+  }
+
+  /* Buttons */
+  .btn {
+    @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-full border-2 border-transparent px-6 py-3 text-sm font-extrabold uppercase tracking-widest transition-colors duration-150 active:translate-y-px;
+  }
+  .btn-red {
+    @apply btn bg-brand-red text-white hover:bg-brand-red-bright;
+  }
+  .btn-gold {
+    @apply btn bg-brand-gold text-ink hover:bg-brand-gold-light;
+  }
+  .btn-ghost {
+    @apply btn border-white/45 text-white hover:border-brand-gold hover:text-brand-gold;
+  }
+
+  /* Cards on the bands */
+  .card {
+    @apply rounded-2xl border border-white/15 bg-ink p-6 sm:p-7;
+  }
+
+  /* G.E.T. M.A.D., the constructive choice, and get mad, the destructive force */
+  .getmad {
+    @apply whitespace-nowrap font-extrabold text-brand-red;
+  }
+  .get-mad {
+    @apply font-bold text-white/60 line-through decoration-brand-red decoration-2;
+  }
+
+  /* Text fields */
+  .field {
+    @apply w-full rounded-xl border border-white/25 bg-ink px-4 py-3 text-base text-white placeholder:text-white/45 focus:border-brand-gold focus:outline-none focus:ring-4 focus:ring-brand-gold/25 aria-[invalid=true]:border-brand-red;
+  }
+
+  /* Header menu: js/main.js marks the section in view with aria-current */
+  .nav-link {
+    @apply whitespace-nowrap rounded-full px-3 py-2 text-[0.92rem] font-semibold text-white/90 transition-colors hover:bg-brand-gold/10 hover:text-brand-gold aria-[current=true]:bg-brand-gold/10 aria-[current=true]:text-brand-gold max-xl:rounded-none max-xl:border-b max-xl:border-white/15 max-xl:px-2 max-xl:py-3.5 max-xl:text-[1.05rem] max-xl:last:border-b-0;
+  }
+
+  /* Printables (resources/): a write-in line, <p class="write"><span>Label</span><i></i></p> */
+  .write {
+    @apply mb-[0.09in] flex items-end gap-[0.08in];
+  }
+  .write > span {
+    @apply flex-none font-bold;
+  }
+  .write > i {
+    @apply min-h-[0.24in] flex-1 border-b border-neutral-900;
+  }
+
+  /* Apply the Mantra setting tabs */
+  .tab {
+    @apply rounded-full border-[1.5px] border-white/30 px-5 py-2.5 text-[0.98rem] font-bold text-white transition-colors aria-selected:border-brand-red aria-selected:bg-brand-red aria-[selected=false]:hover:border-brand-gold aria-[selected=false]:hover:text-brand-gold;
+  }
+}

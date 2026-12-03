@@ -12,68 +12,69 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&display=swap">
-  <link rel="stylesheet" href="../css/sheet.css?v=2026-12-03">
+  <link rel="stylesheet" href="../style.css?v=2026-12-03">
 </head>
-<body>
-  <div class="toolbar">
-    <a href="../index.html#resources">← Back to OKgetmad.com</a>
-    <button type="button" onclick="window.print()">Print or save as PDF</button>
+<body class="bg-ink text-[10.5pt] leading-[1.45] text-neutral-900 [-webkit-print-color-adjust:exact] [print-color-adjust:exact] print:bg-white print:text-[10pt]">
+  <div class="mx-auto flex max-w-[8.5in] flex-wrap items-center justify-between gap-3 px-2 py-5 text-[0.95rem] text-white print:hidden">
+    <a href="../index.html#resources" class="font-bold text-brand-gold hover:underline">← Back to OKgetmad.com</a>
+    <button type="button" onclick="window.print()" class="btn-red text-[0.8rem]">Print or save as PDF</button>
   </div>
 
-  <main class="sheet">
-    <header class="sheet-head">
-      <p class="mark">. . . OK <span class="get">GET</span> <span class="mad">MAD</span></p>
-      <p class="domain">OKGETMAD.COM</p>
+  <!-- On screen: a sheet of paper on black. In print: the sheet only, US Letter (@page in src/input.css). -->
+  <main class="mx-2 mb-6 bg-white p-5 shadow-[0_10px_40px_rgba(0,0,0,0.5)] min-[860px]:mx-auto min-[860px]:mb-8 min-[860px]:min-h-[11in] min-[860px]:w-[8.5in] min-[860px]:px-[0.6in] min-[860px]:py-[0.55in] print:m-0 print:min-h-0 print:w-auto print:p-0 print:shadow-none">
+    <header class="mb-[0.18in] flex flex-wrap items-end justify-between gap-x-4 gap-y-1 border-b-[3px] border-ink pb-[0.12in]">
+      <p class="whitespace-nowrap text-[18pt] font-black leading-none text-ink">. . . OK <span class="inline-block -skew-x-6 italic">GET</span> <span class="inline-block -skew-x-6 italic text-brand-red">MAD</span></p>
+      <p class="text-[8.5pt] font-extrabold tracking-[0.2em] text-brand-gold-deep">OKGETMAD.COM</p>
     </header>
 
-    <h1>R.A.P.S. Team Charter</h1>
-    <p class="subtitle">Reliable Accountability Partnerships</p>
+    <h1 class="mb-[0.04in] text-[22pt] font-black leading-[1.1] tracking-[-0.01em] text-ink">R.A.P.S. Team Charter</h1>
+    <p class="mb-[0.14in] text-[11.5pt] font-bold text-brand-red">Reliable Accountability Partnerships</p>
 
-    <div class="grid-2">
-      <p class="line"><span>Team name</span><i></i></p>
-      <p class="line"><span>Date</span><i></i></p>
+    <div class="grid grid-cols-2 gap-x-[0.1in]">
+      <p class="write"><span>Team name</span><i></i></p>
+      <p class="write"><span>Date</span><i></i></p>
     </div>
-    <p class="quote">A team of two counts. A team is people who face the same sunrise — and the same struggle — together.</p>
+    <p class="mb-[0.1in] border-l-[3px] border-brand-gold pl-[0.14in] italic">A team of two counts. A team is people who face the same sunrise — and the same struggle — together.</p>
 
-    <h2>Our core expectations</h2>
-    <ul class="checks">
-      <li><span><strong>Process and grieve the pain.</strong> No skipping this.</span></li>
-      <li><span><strong>Pay now, play later.</strong> We do the honest work first.</span></li>
-      <li><span><strong>No one left behind.</strong> We go back for people.</span></li>
-      <li><span><strong>Hurting people hurt people.</strong> Conversely, healing people heal people.</span></li>
+    <h2 class="mb-[0.08in] mt-[0.2in] text-[9pt] font-black uppercase tracking-[0.16em] text-brand-gold-deep">Our core expectations</h2>
+    <ul class="grid gap-[0.05in]">
+      <li class="flex items-baseline gap-[0.1in]"><span aria-hidden="true" class="h-[0.13in] w-[0.13in] flex-none translate-y-[0.02in] rounded-sm border-[1.5px] border-ink"></span><span><strong>Process and grieve the pain.</strong> No skipping this.</span></li>
+      <li class="flex items-baseline gap-[0.1in]"><span aria-hidden="true" class="h-[0.13in] w-[0.13in] flex-none translate-y-[0.02in] rounded-sm border-[1.5px] border-ink"></span><span><strong>Pay now, play later.</strong> We do the honest work first.</span></li>
+      <li class="flex items-baseline gap-[0.1in]"><span aria-hidden="true" class="h-[0.13in] w-[0.13in] flex-none translate-y-[0.02in] rounded-sm border-[1.5px] border-ink"></span><span><strong>No one left behind.</strong> We go back for people.</span></li>
+      <li class="flex items-baseline gap-[0.1in]"><span aria-hidden="true" class="h-[0.13in] w-[0.13in] flex-none translate-y-[0.02in] rounded-sm border-[1.5px] border-ink"></span><span><strong>Hurting people hurt people.</strong> Conversely, healing people heal people.</span></li>
     </ul>
 
-    <h2>Our R.A.P.S.: who partners with whom</h2>
-    <p class="note">Each of us has a R.A.P., a Reliable Accountability Partner. When partners link up, the team forms R.A.P.S.</p>
-    <div class="grid-2">
-      <p class="line"><span>Partner</span><i></i><span>&amp;</span><i></i></p>
-      <p class="line"><span>Partner</span><i></i><span>&amp;</span><i></i></p>
-      <p class="line"><span>Partner</span><i></i><span>&amp;</span><i></i></p>
-      <p class="line"><span>Partner</span><i></i><span>&amp;</span><i></i></p>
+    <h2 class="mb-[0.08in] mt-[0.2in] text-[9pt] font-black uppercase tracking-[0.16em] text-brand-gold-deep">Our R.A.P.S.: who partners with whom</h2>
+    <p class="mb-[0.08in] text-[9pt] text-neutral-600">Each of us has a R.A.P., a Reliable Accountability Partner. When partners link up, the team forms R.A.P.S.</p>
+    <div class="grid grid-cols-2 gap-x-[0.1in]">
+      <p class="write"><span>Partner</span><i></i><span>&amp;</span><i></i></p>
+      <p class="write"><span>Partner</span><i></i><span>&amp;</span><i></i></p>
+      <p class="write"><span>Partner</span><i></i><span>&amp;</span><i></i></p>
+      <p class="write"><span>Partner</span><i></i><span>&amp;</span><i></i></p>
     </div>
-    <p class="line"><span>We check in with our partner (how and how often)</span><i></i></p>
+    <p class="write"><span>We check in with our partner (how and how often)</span><i></i></p>
 
-    <h2>How we S.H.A.R.E. to Grow</h2>
-    <p class="line"><span><b class="red">S.</b> Show up for people. We will show up by</span><i></i></p>
-    <p class="line"><span><b class="red">H.</b> How: Hospitality. We will welcome by</span><i></i></p>
-    <p class="line"><span><b class="red">A.</b> And: All Around. We will reach</span><i></i></p>
-    <p class="line"><span><b class="red">R.</b> Regular: Real. We will meet</span><i></i></p>
-    <p class="line"><span><b class="red">E.</b> Emphasis: Everyone. We will include</span><i></i></p>
+    <h2 class="mb-[0.08in] mt-[0.2in] text-[9pt] font-black uppercase tracking-[0.16em] text-brand-gold-deep">How we S.H.A.R.E. to Grow</h2>
+    <p class="write"><span><b class="text-brand-red">S.</b> Show up for people. We will show up by</span><i></i></p>
+    <p class="write"><span><b class="text-brand-red">H.</b> How: Hospitality. We will welcome by</span><i></i></p>
+    <p class="write"><span><b class="text-brand-red">A.</b> And: All Around. We will reach</span><i></i></p>
+    <p class="write"><span><b class="text-brand-red">R.</b> Regular: Real. We will meet</span><i></i></p>
+    <p class="write"><span><b class="text-brand-red">E.</b> Emphasis: Everyone. We will include</span><i></i></p>
 
-    <h2>When a disturbance hits</h2>
-    <p>We say <strong>. . . OK</strong> and run the T.I.P.S. diagnostic out loud, together: name it; classify it as Things, Ideas, People, or Situations; ask what the iceberg reveals; then choose <span class="getmad">G.E.T. M.A.D.</span> Grow Effective Teams, Make A Difference.</p>
+    <h2 class="mb-[0.08in] mt-[0.2in] text-[9pt] font-black uppercase tracking-[0.16em] text-brand-gold-deep">When a disturbance hits</h2>
+    <p class="mb-[0.08in]">We say <strong>. . . OK</strong> and run the T.I.P.S. diagnostic out loud, together: name it; classify it as Things, Ideas, People, or Situations; ask what the iceberg reveals; then choose <span class="getmad">G.E.T. M.A.D.</span> Grow Effective Teams, Make A Difference.</p>
 
-    <h2>Signed</h2>
-    <div class="grid-2">
-      <p class="line"><i></i></p>
-      <p class="line"><i></i></p>
-      <p class="line"><i></i></p>
-      <p class="line"><i></i></p>
-      <p class="line"><i></i></p>
-      <p class="line"><i></i></p>
+    <h2 class="mb-[0.08in] mt-[0.2in] text-[9pt] font-black uppercase tracking-[0.16em] text-brand-gold-deep">Signed</h2>
+    <div class="grid grid-cols-2 gap-x-[0.1in]">
+      <p class="write"><i></i></p>
+      <p class="write"><i></i></p>
+      <p class="write"><i></i></p>
+      <p class="write"><i></i></p>
+      <p class="write"><i></i></p>
+      <p class="write"><i></i></p>
     </div>
 
-    <div class="foot">
+    <div class="mt-[0.16in] flex justify-between gap-4 border-t-[1.5px] border-ink pt-[0.08in] text-[8.5pt] text-neutral-600 [&>strong]:text-ink">
       <span>“Teamwork makes the dream work.” — John Maxwell</span>
       <strong>OKgetmad.com</strong>
     </div>

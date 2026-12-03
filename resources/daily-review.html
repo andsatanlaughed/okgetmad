@@ -12,58 +12,59 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&display=swap">
-  <link rel="stylesheet" href="../css/sheet.css?v=2026-12-03">
+  <link rel="stylesheet" href="../style.css?v=2026-12-03">
 </head>
-<body>
-  <div class="toolbar">
-    <a href="../index.html#resources">← Back to OKgetmad.com</a>
-    <button type="button" onclick="window.print()">Print or save as PDF</button>
+<body class="bg-ink text-[10.5pt] leading-[1.45] text-neutral-900 [-webkit-print-color-adjust:exact] [print-color-adjust:exact] print:bg-white print:text-[10pt]">
+  <div class="mx-auto flex max-w-[8.5in] flex-wrap items-center justify-between gap-3 px-2 py-5 text-[0.95rem] text-white print:hidden">
+    <a href="../index.html#resources" class="font-bold text-brand-gold hover:underline">← Back to OKgetmad.com</a>
+    <button type="button" onclick="window.print()" class="btn-red text-[0.8rem]">Print or save as PDF</button>
   </div>
 
-  <main class="sheet">
-    <header class="sheet-head">
-      <p class="mark">. . . OK <span class="get">GET</span> <span class="mad">MAD</span></p>
-      <p class="domain">OKGETMAD.COM</p>
+  <!-- On screen: a sheet of paper on black. In print: the sheet only, US Letter (@page in src/input.css). -->
+  <main class="mx-2 mb-6 bg-white p-5 shadow-[0_10px_40px_rgba(0,0,0,0.5)] min-[860px]:mx-auto min-[860px]:mb-8 min-[860px]:min-h-[11in] min-[860px]:w-[8.5in] min-[860px]:px-[0.6in] min-[860px]:py-[0.55in] print:m-0 print:min-h-0 print:w-auto print:p-0 print:shadow-none">
+    <header class="mb-[0.18in] flex flex-wrap items-end justify-between gap-x-4 gap-y-1 border-b-[3px] border-ink pb-[0.12in]">
+      <p class="whitespace-nowrap text-[18pt] font-black leading-none text-ink">. . . OK <span class="inline-block -skew-x-6 italic">GET</span> <span class="inline-block -skew-x-6 italic text-brand-red">MAD</span></p>
+      <p class="text-[8.5pt] font-extrabold tracking-[0.2em] text-brand-gold-deep">OKGETMAD.COM</p>
     </header>
 
-    <div class="grid-2">
+    <div class="grid grid-cols-2 gap-[0.1in]">
       <div>
-        <h1>Daily Invitation Review</h1>
-        <p class="subtitle">Today’s invitations, the choices I made, and tomorrow’s reset.</p>
+        <h1 class="mb-[0.04in] text-[22pt] font-black leading-[1.1] tracking-[-0.01em] text-ink">Daily Invitation Review</h1>
+        <p class="mb-[0.14in] text-[11.5pt] font-bold text-brand-red">Today’s invitations, the choices I made, and tomorrow’s reset.</p>
       </div>
-      <p class="line" style="align-self:end"><span>Date</span><i></i></p>
+      <p class="write self-end"><span>Date</span><i></i></p>
     </div>
 
-    <p class="quote">“The path of life is packed full of invitations every single day — from the alarm you set, to the snooze button, to who you sit by. Every invitation requires a choice, and each choice becomes part of the framework of your life.”</p>
+    <p class="mb-[0.1in] border-l-[3px] border-brand-gold pl-[0.14in] italic">“The path of life is packed full of invitations every single day — from the alarm you set, to the snooze button, to who you sit by. Every invitation requires a choice, and each choice becomes part of the framework of your life.”</p>
 
-    <h2>Today’s invitations</h2>
-    <table>
+    <h2 class="mb-[0.08in] mt-[0.2in] text-[9pt] font-black uppercase tracking-[0.16em] text-brand-gold-deep">Today’s invitations</h2>
+    <table class="w-full border-collapse [&_b]:mr-[0.04in] [&_b]:inline-block [&_b]:h-[0.12in] [&_b]:w-[0.12in] [&_b]:rounded-sm [&_b]:border-[1.5px] [&_b]:border-ink [&_b]:align-[-0.01in] [&_td]:h-[0.38in] [&_td]:border-b [&_td]:border-neutral-300 [&_td]:px-[0.06in] [&_th]:border-b-2 [&_th]:border-ink [&_th]:px-[0.06in] [&_th]:pb-[0.04in] [&_th]:text-left [&_th]:text-[8.5pt] [&_th]:uppercase [&_th]:tracking-[0.08em] [&_th]:text-neutral-600">
       <thead>
         <tr><th>The invitation</th><th>The choice I made</th><th>Which direction?</th></tr>
       </thead>
       <tbody>
-        <tr><td></td><td></td><td class="choice"><b></b>get mad &nbsp; <b></b>G.E.T. M.A.D.</td></tr>
-        <tr><td></td><td></td><td class="choice"><b></b>get mad &nbsp; <b></b>G.E.T. M.A.D.</td></tr>
-        <tr><td></td><td></td><td class="choice"><b></b>get mad &nbsp; <b></b>G.E.T. M.A.D.</td></tr>
-        <tr><td></td><td></td><td class="choice"><b></b>get mad &nbsp; <b></b>G.E.T. M.A.D.</td></tr>
-        <tr><td></td><td></td><td class="choice"><b></b>get mad &nbsp; <b></b>G.E.T. M.A.D.</td></tr>
+        <tr><td></td><td></td><td class="w-[1.9in] whitespace-nowrap text-[8.5pt] text-neutral-600"><b></b>get mad &nbsp; <b></b>G.E.T. M.A.D.</td></tr>
+        <tr><td></td><td></td><td class="w-[1.9in] whitespace-nowrap text-[8.5pt] text-neutral-600"><b></b>get mad &nbsp; <b></b>G.E.T. M.A.D.</td></tr>
+        <tr><td></td><td></td><td class="w-[1.9in] whitespace-nowrap text-[8.5pt] text-neutral-600"><b></b>get mad &nbsp; <b></b>G.E.T. M.A.D.</td></tr>
+        <tr><td></td><td></td><td class="w-[1.9in] whitespace-nowrap text-[8.5pt] text-neutral-600"><b></b>get mad &nbsp; <b></b>G.E.T. M.A.D.</td></tr>
+        <tr><td></td><td></td><td class="w-[1.9in] whitespace-nowrap text-[8.5pt] text-neutral-600"><b></b>get mad &nbsp; <b></b>G.E.T. M.A.D.</td></tr>
       </tbody>
     </table>
 
-    <h2>One disturbance I met today</h2>
-    <p class="line"><span>Name it</span><i></i></p>
-    <p class="circle-row"><span>Circle:</span> <span><b>T.</b> Things</span> <span><b>I.</b> Ideas</span> <span><b>P.</b> People</span> <span><b>S.</b> Situations</span></p>
-    <p class="line"><span>The bigger iceberg underneath</span><i></i></p>
-    <p class="line"><span>My <span class="getmad">G.E.T. M.A.D.</span> move</span><i></i></p>
+    <h2 class="mb-[0.08in] mt-[0.2in] text-[9pt] font-black uppercase tracking-[0.16em] text-brand-gold-deep">One disturbance I met today</h2>
+    <p class="write"><span>Name it</span><i></i></p>
+    <p class="mb-[0.09in] flex flex-wrap gap-[0.25in] font-bold [&_b]:text-brand-red"><span>Circle:</span> <span><b>T.</b> Things</span> <span><b>I.</b> Ideas</span> <span><b>P.</b> People</span> <span><b>S.</b> Situations</span></p>
+    <p class="write"><span>The bigger iceberg underneath</span><i></i></p>
+    <p class="write"><span>My <span class="getmad">G.E.T. M.A.D.</span> move</span><i></i></p>
 
-    <h2>My R.A.P. today</h2>
-    <p class="line"><span>Who I partnered with, or who I will call</span><i></i></p>
+    <h2 class="mb-[0.08in] mt-[0.2in] text-[9pt] font-black uppercase tracking-[0.16em] text-brand-gold-deep">My R.A.P. today</h2>
+    <p class="write"><span>Who I partnered with, or who I will call</span><i></i></p>
 
-    <h2>Tomorrow’s reset</h2>
-    <p><strong>. . . OK.</strong> Feet planted. Tomorrow I will choose on purpose:</p>
-    <div class="lines"><i></i><i></i></div>
+    <h2 class="mb-[0.08in] mt-[0.2in] text-[9pt] font-black uppercase tracking-[0.16em] text-brand-gold-deep">Tomorrow’s reset</h2>
+    <p class="mb-[0.08in]"><strong>. . . OK.</strong> Feet planted. Tomorrow I will choose on purpose:</p>
+    <div class="[&>i]:block [&>i]:h-[0.28in] [&>i]:border-b [&>i]:border-neutral-900"><i></i><i></i></div>
 
-    <div class="foot">
+    <div class="mt-[0.16in] flex justify-between gap-4 border-t-[1.5px] border-ink pt-[0.08in] text-[8.5pt] text-neutral-600 [&>strong]:text-ink">
       <span>Start the day with purpose, or with purposelessness. Even the smallest invitation brings consequences — so choose on purpose.</span>
       <strong>OKgetmad.com</strong>
     </div>

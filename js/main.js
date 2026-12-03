@@ -10,13 +10,14 @@
 
   /* ---------- Mobile menu ---------- */
 
-  var toggle = document.querySelector('.nav-toggle');
+  // The icon and the Menu/Close label follow aria-expanded (Tailwind's
+  // group-aria-expanded); the menu follows data-open (data-[open=false]:hidden).
+  var toggle = document.querySelector('[data-nav-toggle]');
   var nav = document.getElementById('site-nav');
 
   function setNav(open) {
     toggle.setAttribute('aria-expanded', String(open));
-    nav.classList.toggle('is-open', open);
-    toggle.querySelector('.nav-toggle-label').textContent = open ? 'Close' : 'Menu';
+    nav.setAttribute('data-open', String(open));
   }
 
   if (toggle && nav) {
@@ -27,7 +28,7 @@
       if (e.target.closest('a')) setNav(false);
     });
     document.addEventListener('keydown', function (e) {
-      if (e.key === 'Escape' && nav.classList.contains('is-open')) {
+      if (e.key === 'Escape' && nav.getAttribute('data-open') === 'true') {
         setNav(false);
         toggle.focus();
       }
@@ -37,7 +38,7 @@
   /* ---------- Highlight the section in view ---------- */
 
   var navLinks = {};
-  document.querySelectorAll('.site-nav a[href^="#"]').forEach(function (a) {
+  document.querySelectorAll('#site-nav a[href^="#"]').forEach(function (a) {
     navLinks[a.getAttribute('href').slice(1)] = a;
   });
   // Sections without their own menu item light up their parent's.
@@ -61,12 +62,13 @@
 
   /* ---------- T.I.P.S. cards ---------- */
 
-  document.querySelectorAll('.tips-card-toggle').forEach(function (btn) {
+  // Without JavaScript the details show (no-js:block) and the hint hides.
+  document.querySelectorAll('[data-tips-toggle]').forEach(function (btn) {
+    var more = document.getElementById(btn.getAttribute('aria-controls'));
     btn.addEventListener('click', function () {
-      var card = btn.closest('.tips-card');
-      var open = !card.classList.contains('is-open');
-      card.classList.toggle('is-open', open);
+      var open = btn.getAttribute('aria-expanded') !== 'true';
       btn.setAttribute('aria-expanded', String(open));
+      more.hidden = !open;
     });
   });
 
@@ -99,7 +101,9 @@
       hintsEl.textContent = '';
       checked().forEach(function (key) {
         var li = document.createElement('li');
+        li.className = 'rounded-r-lg border-l-[3px] border-brand-red bg-white/[0.04] px-4 py-3 text-[0.95rem]';
         var b = document.createElement('b');
+        b.className = 'text-brand-gold';
         b.textContent = NAMES[key] + ': ';
         li.appendChild(b);
         li.appendChild(document.createTextNode(HINTS[key]));
@@ -210,7 +214,7 @@
 
   /* ---------- Apply the Mantra tabs ---------- */
 
-  var tabs = Array.prototype.slice.call(document.querySelectorAll('.tabs [role="tab"]'));
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('#apply [role="tab"]'));
   var applySection = document.getElementById('apply');
 
   var activate = function (tab, focus) {
@@ -293,7 +297,7 @@
       var body = message + '\n\n' + name + '\n' + email;
       window.location.href = 'mailto:drb@DanBarton.me?subject=' + encodeURIComponent(subject) +
         '&body=' + encodeURIComponent(body);
-      var note = contact.querySelector('.form-note');
+      var note = document.getElementById('contact-note');
       if (note) note.textContent = 'Your email app should open with your message. If it doesn’t, write to drb@DanBarton.me.';
     });
   }

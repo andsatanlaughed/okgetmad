@@ -12,21 +12,19 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&display=swap">
-  <link rel="stylesheet" href="/css/styles.css?v=2026-12-03">
+  <link rel="stylesheet" href="/style.css?v=2026-12-03">
 </head>
 <body>
-  <main id="main">
-    <section class="hero" aria-labelledby="nf-title">
-      <div class="wrap hero-inner">
-        <p class="hero-domain">OKGETMAD.COM</p>
-        <p class="lockup" aria-hidden="true">
-          <span class="lockup-ok"><span class="lockup-dots">...</span><span class="lockup-word">OK</span><span class="lockup-dots">...</span></span>
-        </p>
-        <h1 id="nf-title" class="hero-tagline" style="margin-top:2rem">That page isn’t here.</h1>
-        <p style="max-width:32rem;margin:0 auto 2rem">Something went wrong. Feet planted. Let’s reset and move forward.</p>
-        <a class="btn btn-red btn-lg" href="/">Back to OKgetmad.com</a>
-      </div>
-    </section>
+  <main id="main" class="grid min-h-screen place-items-center bg-[radial-gradient(ellipse_60%_50%_at_50%_42%,rgba(206,32,41,0.14),transparent_70%)] px-5 py-16 text-center">
+    <div class="flex flex-col items-center">
+      <p class="mb-6 text-[0.8rem] font-bold tracking-[0.32em] text-brand-gold sm:mb-10 sm:text-[0.95rem]">OKGETMAD.COM</p>
+      <p aria-hidden="true" class="inline-flex items-baseline justify-center text-hero-ok font-black tracking-[-0.02em] text-white [font-stretch:115%]">
+        <span class="ml-[0.08em] mr-[0.3em] text-[0.3em] font-extrabold tracking-[0.22em]">...</span>OK<span class="ml-[0.3em] mr-[0.08em] text-[0.3em] font-extrabold tracking-[0.22em]">...</span>
+      </p>
+      <h1 class="mt-8 text-2xl uppercase tracking-[0.12em] sm:text-3xl">That page isn’t here.</h1>
+      <p class="mb-8 mt-3 max-w-lg">Something went wrong. Feet planted. Let’s reset and move forward.</p>
+      <a href="/" class="btn-red min-h-14 px-9 text-base">Back to OKgetmad.com</a>
+    </div>
   </main>
 </body>
 </html>

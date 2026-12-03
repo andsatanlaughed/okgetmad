@@ -12,82 +12,83 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&display=swap">
-  <link rel="stylesheet" href="../css/sheet.css?v=2026-12-03">
+  <link rel="stylesheet" href="../style.css?v=2026-12-03">
 </head>
-<body>
-  <div class="toolbar">
-    <a href="../index.html#resources">← Back to OKgetmad.com</a>
-    <button type="button" onclick="window.print()">Print or save as PDF</button>
+<body class="bg-ink text-[10.5pt] leading-[1.45] text-neutral-900 [-webkit-print-color-adjust:exact] [print-color-adjust:exact] print:bg-white print:text-[10pt]">
+  <div class="mx-auto flex max-w-[8.5in] flex-wrap items-center justify-between gap-3 px-2 py-5 text-[0.95rem] text-white print:hidden">
+    <a href="../index.html#resources" class="font-bold text-brand-gold hover:underline">← Back to OKgetmad.com</a>
+    <button type="button" onclick="window.print()" class="btn-red text-[0.8rem]">Print or save as PDF</button>
   </div>
 
-  <main class="sheet">
-    <header class="sheet-head">
-      <p class="mark">. . . OK <span class="get">GET</span> <span class="mad">MAD</span></p>
-      <p class="domain">OKGETMAD.COM</p>
+  <!-- On screen: a sheet of paper on black. In print: the sheet only, US Letter (@page in src/input.css). -->
+  <main class="mx-2 mb-6 bg-white p-5 shadow-[0_10px_40px_rgba(0,0,0,0.5)] min-[860px]:mx-auto min-[860px]:mb-8 min-[860px]:min-h-[11in] min-[860px]:w-[8.5in] min-[860px]:px-[0.6in] min-[860px]:py-[0.55in] print:m-0 print:min-h-0 print:w-auto print:p-0 print:shadow-none">
+    <header class="mb-[0.18in] flex flex-wrap items-end justify-between gap-x-4 gap-y-1 border-b-[3px] border-ink pb-[0.12in]">
+      <p class="whitespace-nowrap text-[18pt] font-black leading-none text-ink">. . . OK <span class="inline-block -skew-x-6 italic">GET</span> <span class="inline-block -skew-x-6 italic text-brand-red">MAD</span></p>
+      <p class="text-[8.5pt] font-extrabold tracking-[0.2em] text-brand-gold-deep">OKGETMAD.COM</p>
     </header>
 
-    <h1>The T.I.P.S. Diagnostic</h1>
-    <p class="subtitle">It’s only the T.I.P.S. of the iceberg.</p>
-    <p>These disturbances are never what they appear to be. They are T.I.P.S. of their very own iceberg. They may appear small, but they are always bigger than they first appear. Pause, classify the disturbance, then choose your response.</p>
+    <h1 class="mb-[0.04in] text-[22pt] font-black leading-[1.1] tracking-[-0.01em] text-ink">The T.I.P.S. Diagnostic</h1>
+    <p class="mb-[0.14in] text-[11.5pt] font-bold text-brand-red">It’s only the T.I.P.S. of the iceberg.</p>
+    <p class="mb-[0.08in]">These disturbances are never what they appear to be. They are T.I.P.S. of their very own iceberg. They may appear small, but they are always bigger than they first appear. Pause, classify the disturbance, then choose your response.</p>
 
-    <h2>The four categories</h2>
-    <div class="grid-2">
-      <div class="box">
-        <h3><span class="letter">T.</span> Things</h3>
+    <h2 class="mb-[0.08in] mt-[0.2in] text-[9pt] font-black uppercase tracking-[0.16em] text-brand-gold-deep">The four categories</h2>
+    <div class="grid grid-cols-2 gap-[0.1in]">
+      <div class="break-inside-avoid rounded-md border-[1.5px] border-ink px-[0.12in] py-[0.07in] [&>p+p]:mt-[0.04in] [&>p+p]:text-neutral-600 [&>p]:text-[9pt] [&>p]:leading-[1.38]">
+        <h3 class="mb-[0.04in] flex items-baseline gap-[0.08in] text-[12.5pt] font-black text-ink"><span class="text-[16pt] font-black leading-none text-brand-red">T.</span> Things</h3>
         <p>The tangible objects, resources, or physical conditions that appear to obstruct progress.</p>
         <p>Name the Thing precisely. It is surface evidence of a deeper constraint that can be redesigned, not merely endured.</p>
       </div>
-      <div class="box">
-        <h3><span class="letter">I.</span> Ideas</h3>
+      <div class="break-inside-avoid rounded-md border-[1.5px] border-ink px-[0.12in] py-[0.07in] [&>p+p]:mt-[0.04in] [&>p+p]:text-neutral-600 [&>p]:text-[9pt] [&>p]:leading-[1.38]">
+        <h3 class="mb-[0.04in] flex items-baseline gap-[0.08in] text-[12.5pt] font-black text-ink"><span class="text-[16pt] font-black leading-none text-brand-red">I.</span> Ideas</h3>
         <p>The conceptual frameworks, assumptions, plans, or interpretations that generate friction.</p>
         <p>Separate the Idea from the person who holds it. Refine it, replace it, or integrate it.</p>
       </div>
-      <div class="box">
-        <h3><span class="letter">P.</span> People</h3>
+      <div class="break-inside-avoid rounded-md border-[1.5px] border-ink px-[0.12in] py-[0.07in] [&>p+p]:mt-[0.04in] [&>p+p]:text-neutral-600 [&>p]:text-[9pt] [&>p]:leading-[1.38]">
+        <h3 class="mb-[0.04in] flex items-baseline gap-[0.08in] text-[12.5pt] font-black text-ink"><span class="text-[16pt] font-black leading-none text-brand-red">P.</span> People</h3>
         <p>The human agents whose actions, omissions, or relational patterns produce the disturbance.</p>
         <p>Distinguish the person from the behavior. The Person is never reduced to the problem.</p>
       </div>
-      <div class="box">
-        <h3><span class="letter">S.</span> Situations</h3>
+      <div class="break-inside-avoid rounded-md border-[1.5px] border-ink px-[0.12in] py-[0.07in] [&>p+p]:mt-[0.04in] [&>p+p]:text-neutral-600 [&>p]:text-[9pt] [&>p]:leading-[1.38]">
+        <h3 class="mb-[0.04in] flex items-baseline gap-[0.08in] text-[12.5pt] font-black text-ink"><span class="text-[16pt] font-black leading-none text-brand-red">S.</span> Situations</h3>
         <p>The broader contextual configurations that combine Things, Ideas, and People.</p>
         <p>Map it as a temporary system. Its current arrangement is not inevitable.</p>
       </div>
     </div>
 
-    <h2>The four-step sequence: brief and repeatable</h2>
-    <ol class="steps">
-      <li>Name the disturbance.</li>
-      <li>Assign it to one or more of the four categories.</li>
-      <li>Ask what the larger iceberg structure reveals.</li>
-      <li>Choose the constructive polarity: convert the identified element into an instrument that grows effectiveness and produces measurable difference.</li>
+    <h2 class="mb-[0.08in] mt-[0.2in] text-[9pt] font-black uppercase tracking-[0.16em] text-brand-gold-deep">The four-step sequence: brief and repeatable</h2>
+    <ol class="grid gap-[0.05in]">
+      <li class="flex gap-[0.1in]"><span aria-hidden="true" class="grid h-[0.22in] w-[0.22in] flex-none place-items-center rounded-full bg-ink text-[8.5pt] font-black text-white">1</span>Name the disturbance.</li>
+      <li class="flex gap-[0.1in]"><span aria-hidden="true" class="grid h-[0.22in] w-[0.22in] flex-none place-items-center rounded-full bg-ink text-[8.5pt] font-black text-white">2</span>Assign it to one or more of the four categories.</li>
+      <li class="flex gap-[0.1in]"><span aria-hidden="true" class="grid h-[0.22in] w-[0.22in] flex-none place-items-center rounded-full bg-ink text-[8.5pt] font-black text-white">3</span>Ask what the larger iceberg structure reveals.</li>
+      <li class="flex gap-[0.1in]"><span aria-hidden="true" class="grid h-[0.22in] w-[0.22in] flex-none place-items-center rounded-full bg-ink text-[8.5pt] font-black text-white">4</span>Choose the constructive polarity: convert the identified element into an instrument that grows effectiveness and produces measurable difference.</li>
     </ol>
 
-    <p class="after-steps">The same four categories that once fueled internal destruction now supply the precise leverage points for <span class="getmad">G.E.T. M.A.D.</span> In a team, do it out loud together: surface it, classify it, decide together.</p>
-    <p><strong>First, . . . OK:</strong> your verbal pause. Take it all in. <strong>Then <span class="getmad">G.E.T. M.A.D.</span>:</strong> Grow Effective Teams, Make A Difference!</p>
+    <p class="mb-[0.08in] mt-[0.12in]">The same four categories that once fueled internal destruction now supply the precise leverage points for <span class="getmad">G.E.T. M.A.D.</span> In a team, do it out loud together: surface it, classify it, decide together.</p>
+    <p class="mb-[0.08in]"><strong>First, . . . OK:</strong> your verbal pause. Take it all in. <strong>Then <span class="getmad">G.E.T. M.A.D.</span>:</strong> Grow Effective Teams, Make A Difference!</p>
 
-    <p class="cut">✂ Cut out a wallet card</p>
-    <div class="wallets">
-      <div class="wallet">
-        <p class="mark">. . . OK <span class="get">GET</span> <span class="mad">MAD</span></p>
-        <div class="tips"><span><b>T.</b> Things</span><span><b>I.</b> Ideas</span><span><b>P.</b> People</span><span><b>S.</b> Situations</span></div>
-        <ol>
+    <p class="mb-[0.08in] mt-[0.14in] border-t border-dashed border-neutral-400 pt-[0.06in] text-center text-[8pt] uppercase tracking-[0.12em] text-neutral-600">✂ Cut out a wallet card</p>
+    <div class="flex flex-wrap justify-center gap-[0.2in]">
+      <div class="flex h-[2in] w-[3.5in] max-w-full break-inside-avoid flex-col justify-between border border-dashed border-neutral-500 bg-ink px-[0.15in] py-[0.12in] text-white">
+        <p class="whitespace-nowrap text-[13pt] font-black leading-none">. . . OK <span class="inline-block -skew-x-6 italic">GET</span> <span class="inline-block -skew-x-6 italic text-brand-red">MAD</span></p>
+        <div class="grid grid-cols-2 gap-x-[0.12in] gap-y-[0.01in] text-[8.5pt] font-bold [&_b]:text-brand-red"><span><b>T.</b> Things</span><span><b>I.</b> Ideas</span><span><b>P.</b> People</span><span><b>S.</b> Situations</span></div>
+        <ol class="list-decimal pl-[0.16in] text-[7.5pt] leading-[1.35]">
           <li>Name the disturbance.</li>
           <li>Assign it: T., I., P., or S.</li>
           <li>Ask what the iceberg reveals.</li>
           <li>Choose G.E.T. M.A.D.</li>
         </ol>
-        <p class="wd">OKGETMAD.COM</p>
+        <p class="text-[7pt] font-extrabold tracking-[0.18em] text-brand-gold">OKGETMAD.COM</p>
       </div>
-      <div class="wallet">
-        <p class="mark">. . . OK <span class="get">GET</span> <span class="mad">MAD</span></p>
-        <div class="tips"><span><b>T.</b> Things</span><span><b>I.</b> Ideas</span><span><b>P.</b> People</span><span><b>S.</b> Situations</span></div>
-        <ol>
+      <div class="flex h-[2in] w-[3.5in] max-w-full break-inside-avoid flex-col justify-between border border-dashed border-neutral-500 bg-ink px-[0.15in] py-[0.12in] text-white">
+        <p class="whitespace-nowrap text-[13pt] font-black leading-none">. . . OK <span class="inline-block -skew-x-6 italic">GET</span> <span class="inline-block -skew-x-6 italic text-brand-red">MAD</span></p>
+        <div class="grid grid-cols-2 gap-x-[0.12in] gap-y-[0.01in] text-[8.5pt] font-bold [&_b]:text-brand-red"><span><b>T.</b> Things</span><span><b>I.</b> Ideas</span><span><b>P.</b> People</span><span><b>S.</b> Situations</span></div>
+        <ol class="list-decimal pl-[0.16in] text-[7.5pt] leading-[1.35]">
           <li>Name the disturbance.</li>
           <li>Assign it: T., I., P., or S.</li>
           <li>Ask what the iceberg reveals.</li>
           <li>Choose G.E.T. M.A.D.</li>
         </ol>
-        <p class="wd">OKGETMAD.COM</p>
+        <p class="text-[7pt] font-extrabold tracking-[0.18em] text-brand-gold">OKGETMAD.COM</p>
       </div>
     </div>
   </main>
